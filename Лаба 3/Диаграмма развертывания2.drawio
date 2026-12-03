@@ -1,0 +1,67 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="fb1enGoi4qvD16TMLSDD">
+    <mxGraphModel dx="1195" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-1" parent="1" style="verticalAlign=top;align=left;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="450" width="720" x="390" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="Компьютер студента" vertex="1">
+          <mxGeometry height="30" width="140" x="670" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-3" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;lt;&amp;lt;executable&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Среда разработки PyCharm&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-4" edge="1" parent="1" source="evSSpI9HiF1-i9bYHPJp-3" style="endArrow=classic;startArrow=none;endFill=1;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;dashPattern=10 10;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="evSSpI9HiF1-i9bYHPJp-11" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="460" y="390" as="sourcePoint" />
+            <mxPoint x="620" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-5" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;lt;&amp;lt;executable&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Установщик Python (python.exe)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="205" x="485" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-6" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;lt;&amp;lt;system&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Операционная система&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="650" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-7" edge="1" parent="1" source="evSSpI9HiF1-i9bYHPJp-5" style="endArrow=classic;startArrow=none;endFill=1;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;dashPattern=10 10;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="evSSpI9HiF1-i9bYHPJp-6" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="520" y="520" as="sourcePoint" />
+            <mxPoint x="520" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;требует&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="720" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;требует&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="670" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-10" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;lt;&amp;lt;library&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Библиотеки (pip)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="830" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-11" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;lt;&amp;lt;library&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Интерпретатор&amp;nbsp;&lt;/b&gt;&lt;b&gt;Python&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="205" x="795" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-14" edge="1" parent="1" style="endArrow=classic;startArrow=none;endFill=1;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;dashPattern=10 10;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="evSSpI9HiF1-i9bYHPJp-11" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="940" y="370" as="sourcePoint" />
+            <mxPoint x="1270" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;дополняет&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="940" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-17" edge="1" parent="1" source="evSSpI9HiF1-i9bYHPJp-11" style="endArrow=classic;startArrow=none;endFill=1;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;dashPattern=10 10;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="evSSpI9HiF1-i9bYHPJp-6" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="830" y="530" as="sourcePoint" />
+            <mxPoint x="982" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="evSSpI9HiF1-i9bYHPJp-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;работает в&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="860" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

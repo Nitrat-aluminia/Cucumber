@@ -1,0 +1,55 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="1N_Zo1IFgtzYMs4SHfHa">
+    <mxGraphModel dx="1030" dy="634" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="47P66uPRF6gimtges8yu-29" edge="1" parent="1" source="47P66uPRF6gimtges8yu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="47P66uPRF6gimtges8yu-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Программа" vertex="1">
+          <mxGeometry height="60" width="30" x="400" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-16" edge="1" parent="1" source="47P66uPRF6gimtges8yu-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" target="47P66uPRF6gimtges8yu-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-17" edge="1" parent="1" source="47P66uPRF6gimtges8yu-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="47P66uPRF6gimtges8yu-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-27" edge="1" parent="1" source="47P66uPRF6gimtges8yu-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="47P66uPRF6gimtges8yu-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Выполнить инструкции" vertex="1">
+          <mxGeometry height="80" width="120" x="355" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Удвоить число" vertex="1">
+          <mxGeometry height="80" width="120" x="660" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Вывести на экран результат" vertex="1">
+          <mxGeometry height="80" width="120" x="355" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-30" edge="1" parent="1" source="47P66uPRF6gimtges8yu-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="47P66uPRF6gimtges8yu-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Вывести сообщение о нуле" vertex="1">
+          <mxGeometry height="80" width="120" x="60" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Ввести число" vertex="1">
+          <mxGeometry height="80" width="120" x="110" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="190" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="47P66uPRF6gimtges8yu-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="290" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

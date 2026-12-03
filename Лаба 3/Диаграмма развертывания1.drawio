@@ -1,0 +1,43 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="_xhetx34ASqLBMEsszcW">
+    <mxGraphModel dx="1016" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-1" parent="1" style="verticalAlign=top;align=left;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="410" width="350" x="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="Компьютер пользователя" vertex="1">
+          <mxGeometry height="30" width="160" x="315" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-4" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;lt;&amp;lt;executable&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;main.py (Программа)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="305" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-7" edge="1" parent="1" source="AWH3ir43SJRHAKtn5fMO-4" style="endArrow=classic;startArrow=none;endFill=1;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;dashPattern=10 10;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="AWH3ir43SJRHAKtn5fMO-8" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="330" y="310" as="sourcePoint" />
+            <mxPoint x="490" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-8" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;lt;&amp;lt;library&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Python (Интерпретатор)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="305" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-9" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;lt;&amp;lt;system&amp;gt;&amp;gt;&lt;/div&gt;&lt;b&gt;Операционная система&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="305" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-10" edge="1" parent="1" source="AWH3ir43SJRHAKtn5fMO-8" style="endArrow=classic;startArrow=none;endFill=1;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;dashPattern=10 10;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="AWH3ir43SJRHAKtn5fMO-9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="390" y="440" as="sourcePoint" />
+            <mxPoint x="390" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;требует&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="410" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="AWH3ir43SJRHAKtn5fMO-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;работает в&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="400" y="430" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

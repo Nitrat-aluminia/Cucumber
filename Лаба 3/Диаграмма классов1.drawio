@@ -1,0 +1,72 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="i37u0xgZgdazs-QzOGcX">
+    <mxGraphModel dx="1674" dy="496" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TdkzuTEgiMle1MCLrxds-5" edge="1" parent="1" source="TdkzuTEgiMle1MCLrxds-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=1;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="310" />
+              <mxPoint x="380" y="310" />
+            </Array>
+            <mxPoint x="380" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Программа" vertex="1">
+          <mxGeometry height="114" width="190" x="280" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-2" parent="TdkzuTEgiMle1MCLrxds-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="-интерфейс : Интерфейс&lt;div&gt;-система : Система&lt;/div&gt;&lt;div&gt;-экран : Экран&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="190" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-3" parent="TdkzuTEgiMle1MCLrxds-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="190" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-4" parent="TdkzuTEgiMle1MCLrxds-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+запустить()" vertex="1">
+          <mxGeometry height="26" width="190" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-7" edge="1" parent="1" source="TdkzuTEgiMle1MCLrxds-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=1;exitX=1;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="290" as="sourcePoint" />
+            <mxPoint x="640" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-10" edge="1" parent="1" source="TdkzuTEgiMle1MCLrxds-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamondThin;startFill=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.716;entryY=-0.011;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="290" as="sourcePoint" />
+            <mxPoint x="136.03999999999996" y="379.01" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-11" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Система" vertex="1">
+          <mxGeometry height="90" width="250" x="255" y="400" as="geometry">
+            <mxRectangle height="30" width="90" x="255" y="400" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-12" parent="TdkzuTEgiMle1MCLrxds-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+проверитьНаНоль(число: int): boolean&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-13" parent="TdkzuTEgiMle1MCLrxds-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+удвоить(число: int): int" vertex="1">
+          <mxGeometry height="38" width="250" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-15" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Экран" vertex="1">
+          <mxGeometry height="78" width="210" x="550" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-16" parent="TdkzuTEgiMle1MCLrxds-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+вывестиСообщениеОНуле()" vertex="1">
+          <mxGeometry height="26" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-17" parent="TdkzuTEgiMle1MCLrxds-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+вывестиРезультат(результат: int)" vertex="1">
+          <mxGeometry height="26" width="210" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-25" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Интерфейс" vertex="1">
+          <mxGeometry height="90" width="250" x="-40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-26" parent="TdkzuTEgiMle1MCLrxds-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+запроситьВвод()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="TdkzuTEgiMle1MCLrxds-27" parent="TdkzuTEgiMle1MCLrxds-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+получитьЧисло(): int" vertex="1">
+          <mxGeometry height="38" width="250" y="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

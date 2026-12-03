@@ -1,0 +1,61 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="BSsSwaC5gEozE6wkgOzZ">
+    <mxGraphModel dx="858" dy="528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-31" edge="1" parent="1" source="kEyxVcoBirvvHAA6SHuB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kEyxVcoBirvvHAA6SHuB-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Студент" vertex="1">
+          <mxGeometry height="80" width="40" x="400" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-37" edge="1" parent="1" source="kEyxVcoBirvvHAA6SHuB-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="kEyxVcoBirvvHAA6SHuB-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-38" edge="1" parent="1" source="kEyxVcoBirvvHAA6SHuB-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="kEyxVcoBirvvHAA6SHuB-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Установить Python" vertex="1">
+          <mxGeometry height="60" width="100" x="370" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-35" edge="1" parent="1" source="kEyxVcoBirvvHAA6SHuB-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=0;" target="kEyxVcoBirvvHAA6SHuB-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Установить PyCharm" vertex="1">
+          <mxGeometry height="60" width="100" x="160" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-18" edge="1" parent="1" source="kEyxVcoBirvvHAA6SHuB-17" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;" target="kEyxVcoBirvvHAA6SHuB-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Открыть сайт" vertex="1">
+          <mxGeometry height="60" width="100" x="150" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Произвести установку программы через установщик" vertex="1">
+          <mxGeometry height="80" width="130" x="355" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-23" edge="1" parent="1" source="kEyxVcoBirvvHAA6SHuB-22" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="kEyxVcoBirvvHAA6SHuB-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Установить нужные библиотеки" vertex="1">
+          <mxGeometry height="60" width="100" x="585" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="500" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Произвести первоначальную настройку ПО" vertex="1">
+          <mxGeometry height="80" width="130" x="555" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="kEyxVcoBirvvHAA6SHuB-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="390" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
