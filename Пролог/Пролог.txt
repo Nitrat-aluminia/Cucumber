@@ -1,0 +1,34 @@
+right(1, 2).
+right(2, 3).
+right(3, 4).
+right(4, 1).
+
+left(X, Y) :- right(Y, X).
+
+opposite(1, 3).
+opposite(3, 1).
+opposite(2, 4).
+opposite(4, 2).
+
+solve(Table) :-
+    Table = [seat(1, _, _), seat(2, _, _), seat(3, _, _), seat(4, _, _)],
+    member(seat(P_Wolf, wolf, fauna), Table),
+    member(seat(P_Nif, nif, T_Nif), Table),
+    member(seat(P_Naf, naf, T_Naf), Table),
+    member(seat(P_Nuf, nuf, T_Nuf), Table),
+    permutation([flora, sport, space], [T_Nif, T_Naf, T_Nuf]),
+    left(P_Wolf, P_Naf),
+    opposite(P_Nuf, P_Naf),
+    T_Nuf \= sport,
+    member(seat(P_Space, _, space), Table),
+    right(P_Nif, P_Space).
+
+print_solution :-
+    solve(Table),
+    format('--- РЕШЕНИЕ ---~n'),
+    print_seats(Table).
+
+print_seats([]).
+print_seats([seat(Pos, Name, Theme) | Rest]) :-
+    format('Место ~w: ~w собирает ~w~n', [Pos, Name, Theme]),
+    print_seats(Rest).
