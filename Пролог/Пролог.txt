@@ -10,25 +10,36 @@ opposite(3, 1).
 opposite(2, 4).
 opposite(4, 2).
 
+member(X, [X|_]).
+member(X, [_|T]) :- member(X, T).
+
+perm([], []).
+perm(L, [H|T]) :-
+    select(H, L, R),
+    perm(R, T).
+
+select(X, [X|T], T).
+select(X, [H|T], [H|R]) :- select(X, T, R).
+
 solve(Table) :-
     Table = [seat(1, _, _), seat(2, _, _), seat(3, _, _), seat(4, _, _)],
-    member(seat(P_Wolf, wolf, fauna), Table),
-    member(seat(P_Nif, nif, T_Nif), Table),
-    member(seat(P_Naf, naf, T_Naf), Table),
-    member(seat(P_Nuf, nuf, T_Nuf), Table),
-    permutation([flora, sport, space], [T_Nif, T_Naf, T_Nuf]),
+    member(seat(P_Wolf, 'Серый Волк', 'фауна'), Table),
+    member(seat(P_Nif, 'Ниф-Ниф', T_Nif), Table),
+    member(seat(P_Naf, 'Наф-Наф', T_Naf), Table),
+    member(seat(P_Nuf, 'Нуф-Нуф', T_Nuf), Table),
+    perm(['флора', 'спорт', 'космос'], [T_Nif, T_Naf, T_Nuf]),
     left(P_Wolf, P_Naf),
     opposite(P_Nuf, P_Naf),
-    T_Nuf \= sport,
-    member(seat(P_Space, _, space), Table),
-    right(P_Nif, P_Space).
-
-print_solution :-
-    solve(Table),
-    format('--- РЕШЕНИЕ ---~n'),
-    print_seats(Table).
+    T_Nuf \= 'спорт'.
 
 print_seats([]).
 print_seats([seat(Pos, Name, Theme) | Rest]) :-
-    format('Место ~w: ~w собирает ~w~n', [Pos, Name, Theme]),
+    write('Место '), write(Pos), write(': '),
+    write(Name), write(' собирает '), write(Theme), nl,
     print_seats(Rest).
+
+% Точка входа, которую требует OneCompiler
+program :-
+    solve(Table),
+    write('--- РЕШЕНИЕ ---'), nl,
+    print_seats(Table).
