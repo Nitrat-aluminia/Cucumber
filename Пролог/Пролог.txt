@@ -38,7 +38,6 @@ print_seats([seat(Pos, Name, Theme) | Rest]) :-
     write(Name), write(' собирает '), write(Theme), nl,
     print_seats(Rest).
 
-% Точка входа, которую требует OneCompiler
 program :-
     solve(Table),
     write('--- РЕШЕНИЕ ---'), nl,
